@@ -1,0 +1,110 @@
+{
+  "name": "@aether-pad/sdk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Aether SDK: launch and trade on Elysium, more chains coming",
+  "homepage": "https://aether-app.xyz",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aether-pad/sdk.git"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./shared": {
+      "types": "./dist/shared/index.d.ts",
+      "import": "./dist/shared/index.js"
+    },
+    "./elysium": {
+      "types": "./dist/elysium/index.d.ts",
+      "import": "./dist/elysium/index.js"
+    },
+    "./bsc": {
+      "types": "./dist/bsc/index.d.ts",
+      "import": "./dist/bsc/index.js"
+    },
+    "./hyperevm": {
+      "types": "./dist/hyperevm/index.d.ts",
+      "import": "./dist/hyperevm/index.js"
+    },
+    "./solana": {
+      "types": "./dist/solana/index.d.ts",
+      "import": "./dist/solana/index.js"
+    },
+    "./base": {
+      "types": "./dist/base/index.d.ts",
+      "import": "./dist/base/index.js"
+    },
+    "./ethereum": {
+      "types": "./dist/ethereum/index.d.ts",
+      "import": "./dist/ethereum/index.js"
+    },
+    "./robinhood": {
+      "types": "./dist/robinhood/index.d.ts",
+      "import": "./dist/robinhood/index.js"
+    },
+    "./arbitrum": {
+      "types": "./dist/arbitrum/index.d.ts",
+      "import": "./dist/arbitrum/index.js"
+    },
+    "./avalanche": {
+      "types": "./dist/avalanche/index.d.ts",
+      "import": "./dist/avalanche/index.js"
+    },
+    "./arc": {
+      "types": "./dist/arc/index.d.ts",
+      "import": "./dist/arc/index.js"
+    },
+    "./monad": {
+      "types": "./dist/monad/index.d.ts",
+      "import": "./dist/monad/index.js"
+    },
+    "./xlayer": {
+      "types": "./dist/xlayer/index.d.ts",
+      "import": "./dist/xlayer/index.js"
+    },
+    "./stable": {
+      "types": "./dist/stable/index.d.ts",
+      "import": "./dist/stable/index.js"
+    },
+    "./megaeth": {
+      "types": "./dist/megaeth/index.d.ts",
+      "import": "./dist/megaeth/index.js"
+    },
+    "./tron": {
+      "types": "./dist/tron/index.d.ts",
+      "import": "./dist/tron/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:offline": "AETHER_OFFLINE=1 vitest run"
+  },
+  "dependencies": {
+    "viem": "^2.58.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "~5.9.3",
+    "vitest": "^4.0.0"
+  }
+}

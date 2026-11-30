@@ -1,0 +1,26 @@
+# Arc
+
+> **Coming soon.** The Aether contracts are not deployed on Arc yet. The client throws a `ComingSoonError`
+> for launches, Aether-router trades and contract reads. Market data works today. Elysium is live: see [`../elysium`](../elysium).
+
+| | |
+| --- | --- |
+| Chain id | 5042 |
+| Gas coin | USDC |
+| DEX build | Uniswap v4 |
+
+## Addresses
+
+No addresses are published for this chain yet: `EXPECTED_CONTRACTS` is `null`.
+
+## Use
+
+```ts
+import { createClient } from "@aether-pad/sdk/arc";
+
+const client = createClient();
+await client.api.trending({ chain: "arc" }); // market data on Arc
+await client.buildLaunch({ name: "X", symbol: "X" }); // throws ComingSoonError
+```
+
+The ABIs are in `abi.ts` (Uniswap v4 build).
